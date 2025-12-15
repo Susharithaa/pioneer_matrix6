@@ -1,0 +1,9 @@
+metaflow
+pandas
+openpyxl
+scikit-learn
+joblib
+fastapi
+uvicorn
+pyarrow
+numpy
